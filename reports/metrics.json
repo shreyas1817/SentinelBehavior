@@ -1,0 +1,137 @@
+{
+  "n_events": 108821,
+  "n_entities": 350,
+  "label_distribution": {
+    "normal": 107867,
+    "brute_force": 283,
+    "insider_drift": 256,
+    "low_and_slow_exfiltration": 223,
+    "credential_stuffing": 95,
+    "lateral_movement": 63,
+    "impossible_travel": 28,
+    "device_spoofing": 6
+  },
+  "baseline_statistical_roc_auc": 0.8750689008490327,
+  "stage1_roc_auc": 0.9601219931548983,
+  "stage1_flag_rate": 0.015006294740904789,
+  "sequence_model_standalone_roc_auc": 0.7039647726753493,
+  "stage2_macro_f1": 0.9630931295873921,
+  "stage2_macro_precision": 0.9836851347344231,
+  "stage2_macro_recall": 0.9460603764589801,
+  "stage2_weighted_f1": 0.999281852407045,
+  "stage2_weighted_precision": 0.999293767075847,
+  "stage2_weighted_recall": 0.9993016246416232,
+  "stage2_per_class_f1": {
+    "brute_force": 0.9787234042553191,
+    "credential_stuffing": 0.9387755102040817,
+    "device_spoofing": 1.0,
+    "impossible_travel": 1.0,
+    "insider_drift": 0.9,
+    "lateral_movement": 0.896551724137931,
+    "low_and_slow_exfiltration": 0.990990990990991,
+    "normal": 0.9997034071108145,
+    "macro avg": 0.9630931295873921,
+    "weighted avg": 0.999281852407045
+  },
+  "top_features": [
+    [
+      "session_duration",
+      0.13317600581757186
+    ],
+    [
+      "command_count",
+      0.08361671571477963
+    ],
+    [
+      "login_hour",
+      0.074048937102984
+    ],
+    [
+      "historical_anomaly_count",
+      0.07268526068674136
+    ],
+    [
+      "exfiltration_cmd_flag",
+      0.06449187245558183
+    ],
+    [
+      "device_freq_encoded",
+      0.05163111354453234
+    ],
+    [
+      "resource_rarity_score",
+      0.051352506991761165
+    ],
+    [
+      "rapid_resource_switch",
+      0.04689775742115863
+    ],
+    [
+      "off_hours_flag",
+      0.04280591523898346
+    ],
+    [
+      "failed_attempts",
+      0.03963902818211009
+    ],
+    [
+      "auth_success_rate",
+      0.03961581942369939
+    ],
+    [
+      "auth_method_encoded",
+      0.03758458790045568
+    ],
+    [
+      "new_device_indicator",
+      0.033465594342675056
+    ],
+    [
+      "sensitive_resource_flag",
+      0.03278538994873
+    ],
+    [
+      "sequence_anomaly_score",
+      0.02750918832066334
+    ],
+    [
+      "new_resource_flag",
+      0.02726389977745812
+    ],
+    [
+      "implied_travel_speed_kmh",
+      0.023902094740396694
+    ],
+    [
+      "entity_event_index",
+      0.023097886043566215
+    ],
+    [
+      "resource_diversity",
+      0.02256999172114019
+    ],
+    [
+      "resource_entropy",
+      0.01882117254213031
+    ],
+    [
+      "geo_distance_km",
+      0.018499387301337038
+    ],
+    [
+      "day_of_week",
+      0.014689133811893594
+    ],
+    [
+      "new_country_indicator",
+      0.01436399324761136
+    ],
+    [
+      "travel_speed_flag",
+      0.005486747722038617
+    ]
+  ],
+  "drift_entities_flagged": 209,
+  "drift_entities_total": 308,
+  "drift_significant_feature_windows": 13
+}
